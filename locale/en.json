@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Soft gradient skin",
+    "description": "Nine light vertical-gradient themes for the Harness web UI (Milk apricot, Mist blue, Mint green, Soft peach, Light taro, Sea salt grey, Goose yellow, Pale celadon, Light bean paste): flat linear gradients, lighter on top — no texture, no noise, no patterns, no animation, no glow. A Soft gradient skin entry in the sidebar foot opens a picker that applies instantly with no refresh and remembers the choice in this browser; Reset to native returns the original look in one click. Only base semantic tokens (background, cards, text, dividers, hover) plus the entity surfaces (composer card, menus & dialogs, message bubbles, sidebar nav states) are overridden — no interaction logic changes — and every text pairing is WCAG AA verified (worst 4.5:1). Uninstalling restores the native styles automatically with no global pollution and no residual CSS; a corrupt record falls back to the native theme.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+# Bundle patch referenced by package.json dsh.bundle.patch.
+# Inserts this plugin into the profile boot graph; the Client half owns every
+# visible surface, the Host half is an empty registration.
+- insert:
+    - id: soft-gradient-light-skin
+      name: 'dsh-soft-gradient-light-skin'
